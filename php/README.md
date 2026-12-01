@@ -2,6 +2,8 @@
 
 This PHP package calls Crawlora's hosted FotMob API at `https://api.crawlora.net/api/v1`. It exposes 31 endpoints covering leagues, matches, fixtures, teams, players, search, standings, news, and rankings. It does not call or scrape FotMob directly. Requests require a Crawlora API key and use your Crawlora account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fotmob-php-playground) · [Sign up](https://crawlora.net/signup?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fotmob-php-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fotmob-php-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=fotmob-php-pricing)
+
 ## Install
 
 ```sh
