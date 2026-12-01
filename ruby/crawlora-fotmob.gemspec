@@ -4,7 +4,7 @@ Gem::Specification.new do |spec|
   spec.name = "crawlora-fotmob"
   spec.version = Crawlora::Fotmob::VERSION
   spec.summary = "FotMob API client for Crawlora (31 endpoints)"
-  spec.description = "Ruby client for Crawlora's hosted FotMob API. Covers leagues, matches, fixtures, teams, players, search, standings, news, and rankings across 31 endpoints."
+  spec.description = "Ruby client for Crawlora's hosted FotMob API. Access leagues, matches, fixtures, teams, players, search, standings, news, and rankings. Requires a Crawlora API key."
   spec.authors = ["Crawlora"]
   spec.license = "MIT"
   spec.required_ruby_version = ">= 2.6"

@@ -2,6 +2,8 @@
 
 This Ruby gem calls Crawlora's hosted FotMob API at `https://api.crawlora.net/api/v1`. It exposes 31 endpoints covering leagues, matches, fixtures, teams, players, search, standings, news, and rankings; it does not call or scrape FotMob directly. Requests require your Crawlora API key and use your account's service plan.
 
+[Try in Playground](https://crawlora.net/playground?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=fotmob-ruby-playground) · [Sign up](https://crawlora.net/signup?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=fotmob-ruby-signup) · [Get an API key](https://crawlora.net/app/api-keys?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=fotmob-ruby-api-keys) · [Pricing](https://crawlora.net/pricing?utm_source=rubygems&utm_medium=referral&utm_campaign=platform-clients&utm_content=fotmob-ruby-pricing)
+
 ## Install
 
 ```ruby
